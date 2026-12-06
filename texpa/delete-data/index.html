@@ -18,9 +18,9 @@
 Uninstalling Texpa deliberately keeps your shortcuts, so that a reinstall
 does not lose them. To remove everything Texpa has stored:</p>
 <ol>
-<li><strong>Keep a copy of anything you want.</strong> Your shortcuts are stored in
-   <code>%APPDATA%\texpa\config.json</code>. Copy that file somewhere safe first if you
-   may want them back.</li>
+<li><strong>Keep a copy of anything you want.</strong> In Texpa, open <em>App settings</em> and
+   choose <em>Export</em> under <em>Export and import shortcuts</em> to save your shortcuts
+   to a file. You can bring them back later with <em>Import</em>.</li>
 <li><strong>Quit Texpa.</strong> Close Settings and choose <em>Exit</em> from the Texpa icon in the
    notification area.</li>
 <li><strong>Uninstall Texpa.</strong> Open <em>Settings &gt; Apps &gt; Installed apps</em> in Windows,
@@ -31,7 +31,8 @@ does not lose them. To remove everything Texpa has stored:</p>
    any saved API key.</li>
 <li><strong>Delete update and backup data.</strong> Press <code>Win + R</code>, enter
    <code>%LOCALAPPDATA%\Texpa</code> and delete that folder.</li>
-<li><strong>Delete support files.</strong> If you created support files
+<li><strong>Delete exported and support files.</strong> If you exported shortcuts
+   (<code>texpa-shortcuts-*.json</code>) or created support files
    (<code>texpa-support-*.json</code>), delete them from wherever you saved them.</li>
 </ol>
 <p>If you used the AI feature, you may also want to revoke your API key in your
