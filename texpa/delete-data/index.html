@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deleting your Texpa data</title>
+<meta name="description" content="How to remove everything Texpa stores on your computer.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/">VavaLabs</a>
+  <nav><a href="/texpa/">Texpa</a><a href="mailto:support@vavalabs.co.uk">Support</a></nav>
+</header>
+<main class="legal">
+<h1>Deleting your Texpa data</h1>
+<p>Texpa keeps your shortcuts on your device and never sends them to VavaLabs.
+Uninstalling Texpa deliberately keeps your shortcuts, so that a reinstall
+does not lose them. To remove everything Texpa has stored:</p>
+<ol>
+<li><strong>Keep a copy of anything you want.</strong> Your shortcuts are stored in
+   <code>%APPDATA%\texpa\config.json</code>. Copy that file somewhere safe first if you
+   may want them back.</li>
+<li><strong>Quit Texpa.</strong> Close Settings and choose <em>Exit</em> from the Texpa icon in the
+   notification area.</li>
+<li><strong>Uninstall Texpa.</strong> Open <em>Settings &gt; Apps &gt; Installed apps</em> in Windows,
+   find Texpa, and choose <em>Uninstall</em>.</li>
+<li><strong>Delete your shortcuts and settings.</strong> Press <code>Win + R</code>, enter
+   <code>%APPDATA%\texpa</code> and delete that folder. It contains your shortcuts,
+   backups, files and scripts you added, approvals, and AI settings including
+   any saved API key.</li>
+<li><strong>Delete update and backup data.</strong> Press <code>Win + R</code>, enter
+   <code>%LOCALAPPDATA%\Texpa</code> and delete that folder.</li>
+<li><strong>Delete support files.</strong> If you created support files
+   (<code>texpa-support-*.json</code>), delete them from wherever you saved them.</li>
+</ol>
+<p>If you used the AI feature, you may also want to revoke your API key in your
+AI provider's account.</p>
+<p>Questions: support@vavalabs.co.uk.</p>
+</main>
+<footer class="site-footer">
+  <p>VavaLabs is a trading name of Robert Vava, United Kingdom. Contact: <a href="mailto:support@vavalabs.co.uk">support@vavalabs.co.uk</a></p>
+  <p><a href="/texpa/privacy/">Privacy</a> · <a href="/texpa/terms/">Terms</a> · <a href="/texpa/eula/">EULA</a></p>
+</footer>
+</body>
+</html>
