@@ -11,7 +11,7 @@ import re
 import markdown
 
 ROOT = pathlib.Path(__file__).parent
-TEMPLATE = (ROOT / "templates" / "page.html").read_text()
+TEMPLATE = (ROOT / "templates" / "page.html").read_text(encoding="utf-8")
 EFFECTIVE_DATE = "6 December 2026"
 LINKS = {"EULA.md": "/texpa/eula/", "TERMS.md": "/texpa/terms/", "PRIVACY.md": "/texpa/privacy/"}
 
@@ -20,11 +20,11 @@ def render(path, title, description, body, main_class=""):
     out = ROOT / path / "index.html" if path else ROOT / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(TEMPLATE.format(title=html.escape(title), description=html.escape(description),
-                                   body=body, main_class=main_class))
+                                   body=body, main_class=main_class), encoding="utf-8")
 
 
 def legal(source, path, title, description):
-    text = (ROOT / "content" / source).read_text()
+    text = (ROOT / "content" / source).read_text(encoding="utf-8")
     text = re.sub(r"\n> \*\*Draft for review\.\*\*.*?\n\n", "\n", text, count=1, flags=re.S)
     heading, rest = text.split("\n", 1)
     if source != "DELETE_DATA.md":
@@ -90,4 +90,4 @@ legal("DELETE_DATA.md", "texpa/delete-data", "Deleting your Texpa data",
       "How to remove everything Texpa stores on your computer.")
 (ROOT / "404.html").write_text(TEMPLATE.format(
     title="Page not found", description="Page not found", main_class="",
-    body='<h1>Page not found</h1><p><a href="/">Go to the VavaLabs home page</a></p>'))
+    body='<h1>Page not found</h1><p><a href="/">Go to the VavaLabs home page</a></p>'), encoding="utf-8")
