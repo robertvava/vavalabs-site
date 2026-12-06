@@ -42,6 +42,8 @@ HOME = """
   <h2>Texpa</h2>
   <p>Fast, private text expansion for Windows. Type a short trigger and Texpa writes the rest.</p>
 </a>
+<p><a class="store-badge" href="https://apps.microsoft.com/detail/9NNQDMSF7ZDL?mode=direct">
+  <img src="/assets/microsoft-store-badge.svg" alt="Get it from Microsoft" width="161" height="44"></a></p>
 <p>Questions or feedback: <a href="mailto:support@vavalabs.co.uk">support@vavalabs.co.uk</a></p>
 """
 
@@ -49,7 +51,8 @@ TEXPA = """
 <h1>Texpa</h1>
 <p class="lead">Fast, private text expansion for Windows. Type a short trigger like <code>/sig</code> and Texpa
 expands it into your signature, an address, a reply template or anything else you write often.</p>
-<p><span class="badge">Coming soon to the Microsoft Store</span></p>
+<p><a class="store-badge" href="https://apps.microsoft.com/detail/9NNQDMSF7ZDL?mode=direct">
+  <img src="/assets/microsoft-store-badge.svg" alt="Get it from Microsoft" width="161" height="44"></a></p>
 
 <h2>Free</h2>
 <ul>
