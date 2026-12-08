@@ -27,7 +27,7 @@ def legal(source, path, title, description):
     text = (ROOT / "content" / source).read_text(encoding="utf-8")
     text = re.sub(r"\n> \*\*Draft for review\.\*\*.*?\n\n", "\n", text, count=1, flags=re.S)
     heading, rest = text.split("\n", 1)
-    if source != "DELETE_DATA.md":
+    if source != "DELETE_DATA.md" and "Effective date:" not in rest:
         rest = f"\n*Effective date: {EFFECTIVE_DATE}*\n" + rest
     for name, url in LINKS.items():
         rest = rest.replace(f"]({name})", f"]({url})")
