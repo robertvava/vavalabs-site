@@ -1,6 +1,6 @@
 # Texpa End-User Licence Agreement
 
-> **Draft for review.** Effective date: `[EFFECTIVE DATE]`.
+*Effective date: 8 December 2026*
 
 This End-User Licence Agreement ("EULA") is between you and Robert Vava,
 trading as VavaLabs, United Kingdom ("VavaLabs"). It covers Texpa for Windows

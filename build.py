@@ -12,7 +12,7 @@ import markdown
 
 ROOT = pathlib.Path(__file__).parent
 TEMPLATE = (ROOT / "templates" / "page.html").read_text(encoding="utf-8")
-EFFECTIVE_DATE = "6 December 2026"
+EFFECTIVE_DATE = "8 December 2026"
 LINKS = {"EULA.md": "/texpa/eula/", "TERMS.md": "/texpa/terms/", "PRIVACY.md": "/texpa/privacy/"}
 
 
@@ -27,7 +27,7 @@ def legal(source, path, title, description):
     text = (ROOT / "content" / source).read_text(encoding="utf-8")
     text = re.sub(r"\n> \*\*Draft for review\.\*\*.*?\n\n", "\n", text, count=1, flags=re.S)
     heading, rest = text.split("\n", 1)
-    if source != "DELETE_DATA.md":
+    if source != "DELETE_DATA.md" and "Effective date:" not in rest:
         rest = f"\n*Effective date: {EFFECTIVE_DATE}*\n" + rest
     for name, url in LINKS.items():
         rest = rest.replace(f"]({name})", f"]({url})")
@@ -56,15 +56,16 @@ expands it into your signature, an address, a reply template or anything else yo
 
 <h2>Free</h2>
 <ul>
-  <li>Unlimited plain-text shortcuts, including multi-line text and emoji</li>
+  <li>Up to 15 plain-text shortcuts, including multi-line text and emoji (unlimited during the beta)</li>
   <li>Fill-in arguments and conditions</li>
   <li>Groups to organise your shortcuts</li>
   <li>Works in almost every Windows app, and pauses itself in password fields</li>
 </ul>
 
 <h2>Texpa Pro</h2>
-<p>£4.99/month or £35/year. Free during the beta.</p>
+<p>£4.99/month, £35/year, or £59 once for lifetime access. Free during the beta.</p>
 <ul>
+  <li>Unlimited shortcuts</li>
   <li>Formatted text expansion</li>
   <li>Script expansion: insert the output of a script</li>
   <li>File expansion: insert the contents of a file</li>
