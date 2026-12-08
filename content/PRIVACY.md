@@ -1,8 +1,6 @@
 # Texpa Privacy Policy
 
-> **Draft for review.** Effective date: `[EFFECTIVE DATE]`. Placeholders in
-> `[BRACKETS]` must be completed, and the whole document reviewed, before
-> public release.
+*Effective date: 8 December 2026*
 
 This policy explains how Texpa for Windows handles personal data. Texpa is
 published by Robert Vava, trading as VavaLabs, in the United Kingdom

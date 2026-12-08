@@ -1,7 +1,6 @@
 # Texpa Terms of Use and Subscription Terms
 
-> **Draft for review.** Effective date: `[EFFECTIVE DATE]`. Not legal advice.
-> Have it reviewed before you charge customers.
+*Effective date: 8 December 2026*
 
 These terms are an agreement between you and Robert Vava, trading as
 VavaLabs, United Kingdom ("VavaLabs", "we"). They cover Texpa for Windows and
@@ -12,8 +11,8 @@ by the [End-User Licence Agreement](EULA.md). Contact: support@vavalabs.co.uk.
 
 | Plan | Price | Includes |
 |---|---|---|
-| Free | £0 | Unlimited plain-text shortcuts, multi-line and Unicode text, arguments, conditions, groups, settings, import/export |
-| Texpa Pro | £4.99/month or £35/year, including UK VAT | Everything in Free, plus formatted text, script and file expansion, AI commands (Labs), and future Pro features |
+| Free | £0 | Up to 15 plain-text shortcuts, multi-line and Unicode text, arguments, conditions, groups, settings, import/export |
+| Texpa Pro | £4.99/month or £35/year subscription, or £59 one-off lifetime, including UK VAT | Everything in Free with unlimited shortcuts, plus formatted text, script and file expansion, AI commands (Labs), and future Pro features |
 
 Prices in other countries are shown in the Microsoft Store in local currency.
 We may change which features are included in each plan, as described in
@@ -31,6 +30,11 @@ be charged unless you choose to subscribe.
 - **Billing.** Texpa Pro is sold as a Microsoft Store subscription. The
   purchase is also subject to the Microsoft Store terms of sale and refund
   policy. Microsoft takes the payment.
+- **Free trial.** Subscriptions may include a free trial, shown in the
+  Microsoft Store before you buy. Unless you cancel before the trial ends,
+  the subscription starts and you are charged.
+- **Lifetime.** The lifetime plan is a one-off purchase of Texpa Pro for as
+  long as Texpa is offered on Windows; it does not renew.
 - **Renewal.** Your subscription renews automatically at the end of each
   monthly or yearly period, at the current price, until you cancel.
 - **Cancelling.** Cancel at any time in your Microsoft account under
