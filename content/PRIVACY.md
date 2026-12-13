@@ -14,9 +14,10 @@ data described below. Contact: support@vavalabs.co.uk.
   or diagnostics upload.
 - Texpa never sends your keystrokes, clipboard, or shortcut content to
   VavaLabs.
-- Data leaves your device only when you check for updates, use the optional
-  AI feature with your own provider key, buy a subscription through the
-  Microsoft Store, or contact support.
+- Data leaves your device only when you check for updates, download an
+  offline translation language pack, use the optional AI feature with your
+  own provider key, buy a subscription through the Microsoft Store, or
+  contact support.
 
 ## Data stored on your device
 
@@ -31,6 +32,7 @@ transmitted to VavaLabs:
 - approvals for scripts and files, protected with Windows Data Protection
   (DPAPI);
 - AI settings, including your AI provider API key, protected with DPAPI;
+- offline translation language packs you download;
 - update state: release channel, a random installation identifier used only
   on your device to decide staged roll-outs, and downloaded update files;
 - the local cache of the Settings window.
@@ -54,6 +56,20 @@ receives your IP address and basic request details and handles them under the
 [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 VavaLabs does not receive these logs. The Microsoft Store version is updated
 by the Microsoft Store instead.
+
+### Offline translation language packs
+
+Live translate runs entirely on your device. The first time you use a
+language, Texpa downloads its language pack (Mozilla's translation model
+files) over HTTPS from Mozilla's content delivery network or, if that fails,
+from a copy hosted on GitHub. The request contains no identifier and none of
+your text; the text you translate never leaves your device. As with any web
+request, Mozilla or GitHub receives your IP address and basic request details
+and handles them under the
+[Mozilla Privacy Policy](https://www.mozilla.org/privacy/) or the
+[GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+VavaLabs does not receive these logs. You can delete downloaded packs in
+Texpa's settings.
 
 ### AI commands (optional, "Labs")
 
@@ -105,9 +121,12 @@ We do not sell personal data or share it for advertising. We use these
 processors:
 
 - Zoho Corporation (Zoho Mail, EU data centre) for support email;
-- GitHub, Inc. (GitHub Pages) for the website and update files;
+- GitHub, Inc. (GitHub Pages and GitHub Releases) for the website, update
+  files and the copy of the offline translation language packs;
 - Microsoft, for Store distribution and payments, as an independent
-  controller.
+  controller;
+- Mozilla Corporation, which serves offline translation language packs from
+  its content delivery network, as an independent controller.
 
 Some processors may handle data outside the UK. Where they do, we rely on UK
 adequacy regulations or the UK International Data Transfer Addendum.
