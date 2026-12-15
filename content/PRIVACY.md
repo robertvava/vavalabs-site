@@ -1,8 +1,9 @@
 # Texpa Privacy Policy
 
-*Effective date: 8 December 2026*
+*Effective date: 15 December 2026*
 
-This policy explains how Texpa for Windows handles personal data. Texpa is
+This policy explains how Texpa for Windows and Texpa for Android handle
+personal data. Texpa is
 published by Robert Vava, trading as VavaLabs, in the United Kingdom
 ("VavaLabs", "we", "us"). VavaLabs is the controller for the limited personal
 data described below. Contact: support@vavalabs.co.uk.
@@ -17,7 +18,8 @@ data described below. Contact: support@vavalabs.co.uk.
 - Data leaves your device only when you check for updates, download an
   offline translation language pack, use the optional AI feature with your
   own provider key, buy a subscription through the Microsoft Store, or
-  contact support.
+  contact support. On Android, Google's on-device translation library also
+  sends Google limited diagnostics (see "Texpa for Android" below).
 
 ## Data stored on your device
 
@@ -108,6 +110,62 @@ clipboard and keystroke data, scripts, files, AI prompts and responses, and
 credentials. We keep support correspondence for as long as needed to resolve
 your request, and for no more than 24 months after it is closed.
 
+## Texpa for Android
+
+Texpa for Android works as its own keyboard, or alongside your usual keyboard
+through Android's Accessibility Service. It has no accounts, analytics,
+advertising or tracking of its own. Your shortcuts and settings are stored in
+the app's private storage on your phone. If Android backup is turned on,
+Android may include them in your Google backup, which Google handles under
+its own terms.
+
+### Typing and the Accessibility Service
+
+The Texpa keyboard processes your keystrokes on your phone to detect triggers
+and insert expansions. If you turn on Texpa's Accessibility Service, Texpa
+reads the text of the editable field you are typing in, with any keyboard,
+so it can detect triggers and replace them with your snippets. Texpa asks for
+your consent in the app before you turn the service on. Typed text is
+processed in memory on your phone only. It is never stored, logged, or sent
+to VavaLabs or anyone else. Password fields are always skipped. To insert a
+snippet, Texpa may briefly place it on the clipboard and then restore what
+was there before.
+
+### Contacts (optional)
+
+If you turn on contacts autofill and grant the Contacts permission, the
+keyboard reads names, phone numbers, email addresses and postal addresses
+from your phone's contacts only when you open its Contacts list in a phone,
+email or address field. Contacts are read on your phone only. Texpa never
+uploads, copies or saves them. You can withdraw the permission in Android
+settings at any time.
+
+### Translation and Save to Texpa
+
+"Translate with Texpa" and the keyboard's Translate button translate text on
+your phone using Google ML Kit. The text you translate never leaves your
+phone. The first time you translate into a language, ML Kit downloads its
+language pack (about 30 MB) from Google. ML Kit also sends Google limited
+diagnostics and usage data: device and app information, a per-installation
+identifier, performance metrics and error codes. This data does not include
+the text you translate. Google handles it under the
+[Google Privacy Policy](https://policies.google.com/privacy) as described in
+[ML Kit's data disclosure](https://developers.google.com/ml-kit/android-data-disclosure).
+"Save to Texpa" stores the text you selected as a new shortcut on your phone.
+
+### Sync with Texpa for Windows (optional)
+
+If you choose a sync file, Texpa reads and writes your shortcuts in that file
+through Android's file picker. If the file is in a cloud storage service such
+as OneDrive or Google Drive, that service stores and transfers it under its
+own terms. The file never passes through VavaLabs.
+
+### Google Play
+
+Texpa for Android is distributed through Google Play. Google processes your
+download and any payment under its own terms and privacy policy. Google gives
+us aggregated install, crash and sales statistics, as it does for every app.
+
 ## Legal bases (UK GDPR)
 
 - **Contract:** providing a subscription you bought, and support relating to
@@ -126,7 +184,9 @@ processors:
 - Microsoft, for Store distribution and payments, as an independent
   controller;
 - Mozilla Corporation, which serves offline translation language packs from
-  its content delivery network, as an independent controller.
+  its content delivery network, as an independent controller;
+- Google, for Google Play distribution and for ML Kit language packs and
+  diagnostics on Android, as an independent controller.
 
 Some processors may handle data outside the UK. Where they do, we rely on UK
 adequacy regulations or the UK International Data Transfer Addendum.
@@ -146,6 +206,6 @@ their data.
 
 ## Changes
 
-If a future version adds data processing, such as sync, accounts or a hosted
-AI service, we will update this policy before that version ships and
+If a future version adds data processing, such as accounts or a hosted AI
+service, we will update this policy before that version ships and
 highlight the change in the release notes.
