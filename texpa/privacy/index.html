@@ -14,7 +14,7 @@
 </header>
 <main class="legal">
 <h1>Texpa Privacy Policy</h1>
-<p><em>Effective date: 15 December 2026</em></p>
+<p><em>Effective date: 17 December 2026</em></p>
 <p>This policy explains how Texpa for Windows and Texpa for Android handle
 personal data. Texpa is
 published by Robert Vava, trading as VavaLabs, in the United Kingdom
@@ -77,22 +77,38 @@ and handles them under the
 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
 VavaLabs does not receive these logs. You can delete downloaded packs in
 Texpa's settings.</p>
-<h3>AI commands (optional, "Labs")</h3>
-<p>AI commands are off by default. If you enable them, enter your own OpenAI API
-key and confirm the data-sharing notice, then each time you run an AI command
-Texpa sends directly to OpenAI:</p>
+<h3>AI features (optional, Windows)</h3>
+<p>AI features are off until you set them up. To use them, you choose a
+provider, Google Gemini or OpenAI, enter your own API key for that provider,
+and confirm the data-sharing notice. Then, each time you use Ask Texpa, a
+one-click action, an AI shortcut or a <code>/chat:</code> command, Texpa sends directly
+to the provider you chose:</p>
 <ul>
-<li>the prompt you typed in the command; and</li>
-<li>text you explicitly selected, only if you armed selected-text sharing with
-  its hotkey shortly before running the command.</li>
+<li>the prompt you typed or the action you clicked;</li>
+<li>text you selected, when you open Ask Texpa with text selected. To read
+  the selection, Texpa briefly copies it to the clipboard and then restores
+  what was there before. Ask Texpa shows this text before anything is sent,
+  and you can remove it;</li>
+<li>the text of the box you are typing in, only if you turn on "Include the
+  text box I'm typing in".</li>
 </ul>
-<p>The request goes from your device to OpenAI. It does not pass through
-VavaLabs, and we cannot see it. OpenAI processes it under your agreement with
-OpenAI and its <a href="https://openai.com/policies/privacy-policy">privacy policy</a>.
-Texpa asks OpenAI not to store the request (<code>store: false</code>). Texpa keeps the
-four most recent responses in memory only, and they are cleared when Texpa
-exits. Texpa never captures your screen, documents or clipboard in the
-background.</p>
+<p>Context is limited to 12,000 characters. Texpa never reads password or other
+sensitive fields for AI, and never captures your screen, documents or
+clipboard in the background.</p>
+<p>The request goes from your device to the provider. It does not pass through
+VavaLabs, and we cannot see it. Texpa keeps the four most recent responses in
+memory only, and they are cleared when Texpa exits.</p>
+<p><strong>Google Gemini.</strong> Google processes the request under the
+<a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>
+and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. On
+Google's free tier, Google may use your prompts, context and responses to
+improve its products, and human reviewers may read them. Don't send
+sensitive or confidential information on the free tier. If you enable
+billing on your Google AI Studio project, the paid-tier terms apply instead,
+and Google does not use your requests to improve its products.</p>
+<p><strong>OpenAI.</strong> OpenAI processes the request under your agreement with OpenAI
+and its <a href="https://openai.com/policies/privacy-policy">privacy policy</a>. Texpa
+asks OpenAI not to store the request (<code>store: false</code>).</p>
 <h3>Microsoft Store purchases</h3>
 <p>Subscriptions bought through the Microsoft Store are processed by Microsoft
 under Microsoft's own terms and privacy statement. VavaLabs does not receive
